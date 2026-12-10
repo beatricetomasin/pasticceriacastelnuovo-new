@@ -15,8 +15,7 @@ a { color: var(--cocoa); }
 .site-nav .nav-link, .site-nav .navbar-brand { color: var(--cocoa); }
 .site-nav .nav-link:hover, .site-nav .nav-link:focus-visible { color: var(--peach-dark); }
 
-.hero { padding: 5.5rem 0 6.5rem; color: var(--cream); position: relative; animation: rise .8s ease-out both; 
-       background: linear-gradient(rgba(58, 35, 24, 0.68)), url("imgs/hero-image.png") center / cover no-repeat, var(--cocoa); }
+.hero { padding: 5.5rem 0 6.5rem; background: var(--cocoa); color: var(--cream); position: relative; animation: rise .8s ease-out both; }
 .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 18px;
   background: radial-gradient(circle at 12px 0, transparent 12px, var(--cream) 13px) 0 0 / 24px 18px repeat-x; }
 .hero-kicker { color: var(--peach); letter-spacing: .12em; text-transform: uppercase; font-weight: 700; }
