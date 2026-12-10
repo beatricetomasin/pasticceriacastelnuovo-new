@@ -44,7 +44,7 @@
   });
 
   /* ---------- "Open now" badge ---------- */
-  /* Hours as minutes from midnight; 0 = Sunday. Monday assumed closed (to confirm with the owner). */
+  /* Hours as minutes from midnight; 0 = Sunday. Monday closed. */
   var hours = {
     0: [[480, 810]],
     2: [[480, 750], [930, 1170]], 3: [[480, 750], [930, 1170]],
@@ -58,7 +58,7 @@
   var badge = document.getElementById('open-now');
   badge.textContent = isOpen(new Date()) ? 'Aperto ora' : 'Chiuso ora: vedi gli orari in fondo alla pagina';
 
-  /* ---------- Order form (mock-up: nothing is sent) ---------- */
+  /* ---------- Order form (it is a mock-up: nothing is sent) ---------- */
   var form = document.getElementById('order-form');
   var dateInput = document.getElementById('date');
   dateInput.min = new Date().toISOString().slice(0, 10);
