@@ -21,16 +21,16 @@ W3C validator: 6 errors, 21 warnings. Targets for this version: 90+ performance,
 ## Features
 - Bootstrap 5 grid, navbar, cards and carousel, plus custom Flexbox/CSS (palette variables, scalloped hero edge, hover effects)
 - JavaScript: cookie banner, A/B test on the hero button, "open now" badge, order form validation
-- Mock-ups: order form and reviews (nothing is sent; reviews are placeholders). Social links are stubs.
+- Mock-ups: order form and reviews (nothing is sent; reviews are placeholders). Social links (some are stubs).
 
 ## Structure
 ```
 index.html
-css/style.css
-js/main.js
-img/
-presentation/presentation.qmd   (Reveal.js source, Quarto)
-presentation/presentation.html  (Reveal.js slides)
+mystyle.css
+main.js
+imgs/
+Presentation/presentation.qmd   (Reveal.js source, Quarto)
+Presentation/index.html  (Reveal.js slides)
 README.md
 ```
 
@@ -39,7 +39,4 @@ README.md
 - [reveal.js 5.1.0](https://revealjs.com/), MIT licence, via jsDelivr (presentation)
 - Fonts Playfair Display and Nunito Sans, [Google Fonts](https://fonts.google.com/), SIL Open Font Licence
 - Business information (address, services, history) rewritten from the public website of the Pasticceria Castelnuovo
-- Photos: none yet; add only with the owner's permission and credit them here
-
-## To confirm with the owner
-Sunday afternoon opening hours (the original site gives two different times) and whether the shop is closed on Mondays.
+- Photos: credit them here
