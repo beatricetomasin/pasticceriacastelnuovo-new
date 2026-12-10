@@ -62,7 +62,7 @@
         <div class="row g-4">
           <div class="col-sm-6 col-lg-3"><div class="card h-100"><div class="card-body"><i class="bi bi-cake2" aria-hidden="true"></i><h3 class="h5">Torte personalizzate</h3><p>Realizzate secondo i desideri del cliente.</p></div></div></div>
           <div class="col-sm-6 col-lg-3"><div class="card h-100"><div class="card-body"><i class="bi bi-bag-heart" aria-hidden="true"></i><h3 class="h5">Ordini online</h3><p>Ritiro in negozio o consegna a Milano e dintorni.</p></div></div></div>
-          <div class="col-sm-6 col-lg-3"><div class="card h-100"><div class="card-body"><i class="bi bi-truck" aria-hidden="true"></i><h3 class="h5">Consegna a domicilio</h3><p>Costo da valutare in base alla zona.</p></div></div></div>
+          <div class="col-sm-6 col-lg-3"><div class="card h-100"><div class="card-body"><i class="bi bi-truck" aria-hidden="true"></i><h3 class="h5">Consegna a domicilio</h3><p>Disponibile per Milano città e hinterland.</p></div></div></div>
           <div class="col-sm-6 col-lg-3"><div class="card h-100"><div class="card-body"><i class="bi bi-cup-hot" aria-hidden="true"></i><h3 class="h5">Rinfreschi</h3><p>Proposte dolci e salate per ogni occasione.</p></div></div></div>
         </div>
       </div>
@@ -70,12 +70,12 @@
 
     <section class="section" id="recensioni">
       <div class="container">
-        <h2>Cosa dicono di noi</h2>
+        <h2>Cosa i nostri clienti dicono di noi</h2>
         <div id="reviews" class="carousel slide" data-bs-ride="carousel">
           <div class="carousel-inner">
-            <div class="carousel-item active"><blockquote class="review"><p>Recensione di esempio: paste fresche e personale gentile.</p><footer>Cliente (testo segnaposto)</footer></blockquote></div>
-            <div class="carousel-item"><blockquote class="review"><p>Recensione di esempio: la torta su ordinazione era perfetta.</p><footer>Cliente (testo segnaposto)</footer></blockquote></div>
-            <div class="carousel-item"><blockquote class="review"><p>Recensione di esempio: una pasticceria come non se ne trovano più.</p><footer>Cliente (testo segnaposto)</footer></blockquote></div>
+            <div class="carousel-item active"><blockquote class="review"><p>Ambiente molto accogliente e da personale gentilissimo.</p><footer>Luca</footer></blockquote></div>
+            <div class="carousel-item"><blockquote class="review"><p>Qualità eccezionale, prezzi in linea e un'esperienza davvero piacevole.</p><footer>Giulia</footer></blockquote></div>
+            <div class="carousel-item"><blockquote class="review"><p>Pasticceria storica con prodotti di ottima qualità e si sente. Tornerò sicuramente!</p><footer>Alessandro</footer></blockquote></div>
           </div>
           <button class="carousel-control-prev" type="button" data-bs-target="#reviews" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Precedente</span></button>
           <button class="carousel-control-next" type="button" data-bs-target="#reviews" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Successiva</span></button>
@@ -88,15 +88,15 @@
         <div class="row justify-content-center">
           <div class="col-lg-7">
             <h2>Ordina o prenota</h2>
-            <p>Compila il modulo: è una simulazione, nessun ordine viene inviato.</p>
+            <p>Compila il modulo</p>
             <form id="order-form" novalidate>
               <div class="mb-3"><label for="name" class="form-label">Nome</label><input type="text" class="form-control" id="name" required minlength="2"><div class="invalid-feedback">Inserisci il tuo nome.</div></div>
               <div class="mb-3"><label for="phone" class="form-label">Telefono</label><input type="tel" class="form-control" id="phone" required pattern="[0-9 +]{8,15}"><div class="invalid-feedback">Inserisci un numero di telefono valido.</div></div>
-              <div class="mb-3"><label for="type" class="form-label">Cosa desideri?</label><select class="form-select" id="type" required><option value="" selected disabled>Scegli</option><option>Torta personalizzata</option><option>Vassoio di paste</option><option>Rinfresco</option></select><div class="invalid-feedback">Scegli un'opzione.</div></div>
+              <div class="mb-3"><label for="type" class="form-label">Cosa desideri?</label><select class="form-select" id="type" required><option value="" selected disabled>Scegli</option><option>Torta personalizzata</option><option>Vassoio di paste</option><option>Rinfresco</option><option>Servizio a domicilio</option></select><div class="invalid-feedback">Scegli un'opzione.</div></div>
               <div class="mb-3"><label for="date" class="form-label">Data di ritiro</label><input type="date" class="form-control" id="date" required><div class="invalid-feedback">Scegli una data futura.</div></div>
               <button type="submit" class="btn btn-peach">Invia richiesta</button>
             </form>
-            <div id="form-ok" class="alert alert-success mt-3 d-none" role="status">Grazie! È un prototipo: nessuna richiesta è stata inviata.</div>
+            <div id="form-ok" class="alert alert-success mt-3 d-none" role="status">Grazie! This is a simulation: no request was forwarded.</div>
           </div>
         </div>
       </div>
@@ -105,13 +105,13 @@
     <section class="section" id="contatti">
       <div class="container">
         <h2>Dove siamo</h2>
-        <address>via dei Tulipani 18, 20146 Milano<br>Metro M4 Gelsomini<br><a href="tel:+390248950168"><i class="bi bi-telephone" aria-hidden="true"></i> +39 02 48950168</a></address>
+        <address>via dei Tulipani 18, 20146 Milano<br>Metro M4 Gelsomini<br><a href="tel:+390248950168"><i class="bi bi-telephone" aria-hidden="true"></i> +39 02 48950168</a><br><a href="mailto:info@pasticceriacastelnuovo.it"<i class="bi bi-envelope" aria-hidden="true"></i> info@pasticceriacastelnuovo.it</a></address>
         <h3>Orari</h3>
         <ul class="list-unstyled">
           <li>Lunedì: chiuso</li>
-          <li>Martedì-venerdì: 8:00-12:30 e 15:30-19:30</li>
-          <li>Sabato: 8:00-13:00 e 15:30-19:30</li>
-          <li>Domenica: 8:00-13:30 e 15:30-19:00</li>
+          <li>Martedì-venerdì: 8:00-12:30 – 15:30-19:30</li>
+          <li>Sabato: 8:00-13:00 – 15:30-19:30</li>
+          <li>Domenica: 8:00-13:30 – 15:30-19:00</li>
           <li>Colazione: martedì-domenica 8:00-12:00</li>
         </ul>
         <h3>Orari servizio da asporto</h3>
@@ -136,7 +136,7 @@
         </a>
         </li>
       </ul>
-      <p class="small mb-1">Disclaimer: Proposta di redesign realizzata per un esame universitario. Questo non è il sito ufficiale della Pasticceria Castelnuovo.</p>
+      <p class="small mb-1">Disclaimer: This is a redesign proposal for an exam project. This is not the Pasticceria Castelnuovo official website.</p>
       <p class="small mb-0">Credits: <a href="https://getbootstrap.com/">Bootstrap</a>, <a href="https://icons.getbootstrap.com/">Bootstrap Icons</a>, Playfair Display and Nunito Sans fonts from <a href="https://fonts.google.com/">Google Fonts</a>.</p>
     </div>
   </footer>
