@@ -4,7 +4,7 @@ Redesign proposal (model website) for the **Pasticceria Castelnuovo**, Milan, fo
 
 ## How to view it
 - Live page: https://beatricetomasin.github.io/pasticceriacastelnuovo-new/
-- Locally: clone the repo and open `index.html`. No build step.
+- Locally: clone the repo and open `index.html`.
 
 ## Why a redesign
 Baseline of the existing site (mobile / desktop), measured with PageSpeed Insights:
