@@ -3,7 +3,7 @@
 Redesign proposal (model website) for the **Pasticceria Castelnuovo**, Milan, for a university web communication exam. It is an unofficial student project, not affiliated with the business.
 
 ## How to view it
-- Live page: https://beatricetomasin.github.io/castelnuovo-new/
+- Live page: https://beatricetomasin.github.io/pasticceriacastelnuovo-new/
 - Locally: clone the repo and open `index.html`. No build step.
 
 ## Why a redesign
