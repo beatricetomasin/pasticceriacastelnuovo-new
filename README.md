@@ -7,7 +7,7 @@ A redesign proposal (model website) for the **Pasticceria Castelnuovo**, a famil
 ## How to view it
 - **Live page:** `https://<github-username>.github.io/castelnuovo-new/`
 - **Presentation (Reveal.js):** `https://<github-username>.github.io/castelnuovo-new/presentation/presentation.html`
-- **Locally:** clone the repository and open `index.html` in a browser. No build step or server is needed.
+- **Locally:** clone the repository and open `index.html` in a browser.
 
 ## Why a redesign
 The existing website (pasticceriacastelnuovo.it) was last edited in 2017 and has accessibility, performance and markup problems. Baseline measured with Google PageSpeed Insights and the W3C Markup Validator:
