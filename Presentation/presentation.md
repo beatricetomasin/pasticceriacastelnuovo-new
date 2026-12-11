@@ -33,21 +33,18 @@ Weaknesses:
 
 ## Results
 
-| Metric | Before (mobile) | Before (desktop) |
-|---|---|---|
-| Performance | 70 |  |
-| Accessibility | 67 |  |
-| Best practices | 69 |  |
-| SEO | 100 | 100 |
+| Metric | Before (mobile) | Before (desktop) | After (mobile) | After (desktop) |
+|---|---|---|---|---|
+| Performance | 70 | 83 | 72 | 97 |
+| Accessibility | 67 | 67 | 100 | 100 |
+| Best practices | 69 | 73 | 100 | 100 |
+| SEO | 100 | 100 | 100 | 100 |
 
-W3C errors: 6, warnings: 
-
-*insert after-scores*
+W3C validator: **6 errors and 21 warnings** before; **no warnings or errors** after.
 
 ## Long-term plan
 
 - Products page with category filters
 - Real photos
 - A real ordering back end
-- Analytics to read the A/B test
 - Instagram and WhatsApp integration
