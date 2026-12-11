@@ -47,8 +47,8 @@
     <section class="section" id="storia">
       <div class="container">
         <div class="row g-4 align-items-center">
-          <div class="col-md-5"><div class="photo-slot" role="img" aria-label="Segnaposto per una foto della vetrina">Foto della vetrina</div></div>
-          <div class="col-md-7">
+          <div class="col-md-6"><img src="imgs/negozio.jpg" alt="Vetrina della Pasticceria Castelnuovo" class="img-fluid rounded-3 w-150"></div>
+          <div class="col-md-6">
             <h2>Tre generazioni di storia</h2>
             <p>La storia della Pasticceria Castelnuovo nasce nel 1927 dalla passione di Enrico Castelnuovo, che inizia giovanissimo il mestiere di pasticcere. 
               Nel 1945, insieme alla moglie Maria, apre la prima pasticceria artigianale a Oggiono (LC). Dopo il trasferimento a Milano, l'attività si stabilisce nel quartiere Lorenteggio, nell'attuale sede di via dei Tulipani 18. 
@@ -71,10 +71,86 @@
         </div>
       </div>
     </section>
+    
+    <section class="section" id="torte">
+  <div class="container">
+    <h2 class="text-center mb-4">Le nostre torte</h2>
+
+    <div id="cakesCarousel" class="carousel slide mx-auto" style="max-width: 720px;">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#cakesCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Torta Fior di Pesco"></button>
+        <button type="button" data-bs-target="#cakesCarousel" data-bs-slide-to="1" aria-label="Torta Enrico"></button>
+        <button type="button" data-bs-target="#cakesCarousel" data-bs-slide-to="2" aria-label="Cheesecake"></button>
+        <button type="button" data-bs-target="#cakesCarousel" data-bs-slide-to="3" aria-label="Millefoglie"></button>
+        <button type="button" data-bs-target="#cakesCarousel" data-bs-slide-to="4" aria-label="Sacher"></button>
+        <button type="button" data-bs-target="#cakesCarousel" data-bs-slide-to="5" aria-label="Saint Honoré"></button>
+      </div>
+
+      <div class="carousel-inner rounded-3 shadow-sm">
+        <div class="carousel-item active">
+          <img src="imgs/Fiordipesco.jpg" class="d-block w-100 cake-slide" alt="Torta Fior di Pesco della Pasticceria Castelnuovo">
+          <div class="carousel-caption d-none d-md-block">
+            <h3>Torta Fior di Pesco</h3>
+            <p>La nostra specialità alla pesca e crema.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="imgs/TortaEnrico.jpg" class="d-block w-100 cake-slide" alt="Torta Enrico dedicata al fondatore">
+          <div class="carousel-caption d-none d-md-block">
+            <h3>Torta Enrico</h3>
+            <p>La ricetta storica di famiglia dedicata al nonno.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="imgs/cheesecake.jpg" class="d-block w-100 cake-slide" alt="Cheesecake della Pasticceria Castelnuovo">
+          <div class="carousel-caption d-none d-md-block">
+            <h3>Cheesecake</h3>
+            <p>Specialità alla panna e frutta.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="imgs/millefoglie.jpg" class="d-block w-100 cake-slide" alt="Millefoglie della Pasticceria Castelnuovo">
+          <div class="carousel-caption d-none d-md-block">
+            <h3>Millefoglie</h3>
+            <p>La nostra millefoglie dorata.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="imgs/sacher.jpg" class="d-block w-100 cake-slide" alt="Sacher della Pasticceria Castelnuovo">
+          <div class="carousel-caption d-none d-md-block">
+            <h3>Sacher</h3>
+            <p>Ottima la nostra variante al lampone.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="imgs/sainthonore.jpg" class="d-block w-100 cake-slide" alt="Saint Honoré della Pasticceria Castelnuovo">
+          <div class="carousel-caption d-none d-md-block">
+            <h3>Saint Honoré</h3>
+            <p>Specialità alla crema e caramello.</p>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#cakesCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Precedente</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#cakesCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Successiva</span>
+      </button>
+    </div>
+  </div>
+</section>
 
     <section class="section" id="recensioni">
       <div class="container">
-        <h2>Cosa dicono i nostri clienti</h2>
+        <h2 class="text-center mb-4">Cosa dicono i nostri clienti</h2>
         <div id="reviews" class="carousel slide" data-bs-ride="carousel">
           <div class="carousel-inner">
             <div class="carousel-item active"><blockquote class="review"><p>Ambiente molto accogliente e personale gentilissimo.</p><footer>Luca</footer></blockquote></div>
