@@ -64,7 +64,11 @@
   /* ---------- Order form (it is a mock-up: nothing is sent) ---------- */
   var form = document.getElementById('order-form');
   var dateInput = document.getElementById('date');
-  dateInput.min = new Date().toISOString().slice(0, 10);
+  var nowLocal = new Date();
+  var yyyy = nowLocal.getFullYear();
+  var mm = String(nowLocal.getMonth() + 1).padStart(2, '0');
+  var dd = String(nowLocal.getDate()).padStart(2, '0');
+  dateInput.min = yyyy + '-' + mm + '-' + dd;
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     form.classList.add('was-validated');
