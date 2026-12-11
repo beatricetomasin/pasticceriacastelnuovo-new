@@ -1,6 +1,6 @@
 ---
 title: "pasticceriacastelnuovo-new"
-subtitle: "A web redesign proposal for the Pasticceria Castelnuovo, Milan"
+subtitle: "A web redesign proposal for the Pasticceria Castelnuovo in Milan"
 author: "Beatrice Tomasin"
 ---
 
@@ -13,7 +13,8 @@ Weaknesses:
 - Pinch-zoom blocked on phones
 - Two different Sunday opening times
 - Bank details published in the footer
-- Mobile performance 70, accessibility 67, 6 W3C errors
+- Mobile performance 70, accessibility 67
+- 6 W3C errors
 
 ## The proposal
 
