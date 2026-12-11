@@ -51,7 +51,7 @@ README.md
 ## Credits and acknowledgements
 - [Bootstrap 5.3.3](https://getbootstrap.com/) and [Bootstrap Icons 1.11.3](https://icons.getbootstrap.com/), MIT licence, loaded from jsDelivr
 - Fonts [Playfair Display](https://fonts.google.com/specimen/Playfair+Display) and [Nunito Sans](https://fonts.google.com/specimen/Nunito+Sans), SIL Open Font Licence, via Google Fonts
-- [reveal.js 5.1.0](https://revealjs.com/), MIT licence, loaded from jsDelivr (presentation)
+- [reveal.js 5.1.0](https://revealjs.com/), MIT licence, loaded from jsDelivr
 - Business information (history, address, services, hours, contacts) comes from the public website of the Pasticceria Castelnuovo
 - Photos in `imgs/`: from the public website of Pasticceria Castelnuovo
 - Customer reviews: invented by the author
