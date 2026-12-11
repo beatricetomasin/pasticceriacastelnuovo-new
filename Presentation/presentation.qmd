@@ -2,25 +2,13 @@
 title: "pasticceriacastelnuovo-new"
 subtitle: "A web redesign proposal for the Pasticceria Castelnuovo in Milan"
 author: "Beatrice Tomasin"
-format:
-  revealjs:
-    theme: simple
-    slide-number: true
-    embed-resources: true
 ---
 
-```{css}
-/* Slide titles: change these sizes to taste */
-.reveal h2 { font-size: 1.4em; }
-.reveal h1 { font-size: 1.9em; }
-```
-
-## The idea {.smaller}
+## The idea
 
 A small, family-run Milan bakery with a website that needed refactoring.
 
 Weaknesses:
-
 - Last edited in 2017
 - Pinch-zoom blocked on phones
 - Two different Sunday opening times
@@ -61,3 +49,4 @@ W3C validator: **6 errors and 21 warnings** before; **no warnings or errors** af
 - Real photos
 - A real ordering back end
 - Instagram and WhatsApp integration
+
