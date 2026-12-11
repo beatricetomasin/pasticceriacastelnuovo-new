@@ -1,4 +1,4 @@
-# castelnuovo-new
+# pasticceriacastelnuovo-new
 
 A redesign proposal (model website) for the **Pasticceria Castelnuovo**, a family-run bakery in Milan, created for a university web communication exam.
 
