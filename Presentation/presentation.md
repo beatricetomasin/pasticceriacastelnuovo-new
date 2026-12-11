@@ -6,9 +6,10 @@ author: "Beatrice Tomasin"
 
 ## The idea
 
-A small, family-run Milan bakery (since 1945) with a website that no longer serves its customers.
+A small, family-run Milan bakery with a website that needed refactoring.
 
-- Last edited in 2017, images from 2016
+Weaknesses:
+- Last edited in 2017
 - Pinch-zoom blocked on phones
 - Two different Sunday opening times
 - Bank details published in the footer
@@ -16,11 +17,11 @@ A small, family-run Milan bakery (since 1945) with a website that no longer serv
 
 ## The proposal
 
-**Goal:** a fast, accessible, easy-to-maintain site that helps people order cakes and find the shop.
+**Goal:** a faster, more accessible, easy-to-maintain site that helps people order cakes and find the shop.
 
 - Single-page prototype in Italian, designed mobile-first
 - Order and booking form, reviews, opening hours with an "open now" badge
-- Warm identity: cream, cocoa and peach ("Fior di Pesco")
+- Warm identity: cream, cocoa and peach
 
 ## Technology
 
@@ -32,30 +33,21 @@ A small, family-run Milan bakery (since 1945) with a website that no longer serv
 
 ## Results
 
-| Metric | Before (mobile) | Target |
+| Metric | Before (mobile) | Before (desktop) |
 |---|---|---|
-| Performance | 70 | 90+ |
-| Accessibility | 67 | 95+ |
-| Best practices | 69 | 95+ |
+| Performance | 70 |  |
+| Accessibility | 67 |  |
+| Best practices | 69 |  |
 | SEO | 100 | 100 |
-| W3C errors | 6 | 0 |
 
-*After-scores to be measured on the published page.*
+W3C errors: 6, warnings: 
 
-## Long-term plans
+*insert after-scores*
+
+## Long-term plan
 
 - Products page with category filters
-- Italian / English switcher
-- Real photos, with the owner's permission
-- A real ordering back end and payment
+- Real photos
+- A real ordering back end
 - Analytics to read the A/B test
 - Instagram and WhatsApp integration
-
-## Lessons learnt
-
-*Draft: replace with your own experience.*
-
-- Measure before redesigning: numbers make the case
-- Accessibility problems often come from small settings
-- Check every fact with the owner (hours, contacts)
-- Small, frequent commits keep the project clear
