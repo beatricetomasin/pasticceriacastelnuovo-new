@@ -1,7 +1,14 @@
+
 ---
 title: "pasticceriacastelnuovo-new"
 subtitle: "A web redesign proposal for the Pasticceria Castelnuovo in Milan"
 author: "Beatrice Tomasin"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    embed-resources: true
+    css: styles.css
 ---
 
 ## The idea
