@@ -9,11 +9,18 @@ format:
     embed-resources: true
 ---
 
-## The idea
+```{css}
+/* Slide titles: change these sizes to taste */
+.reveal h2 { font-size: 1.4em; }
+.reveal h1 { font-size: 1.9em; }
+```
+
+## The idea {.smaller}
 
 A small, family-run Milan bakery with a website that needed refactoring.
 
 Weaknesses:
+
 - Last edited in 2017
 - Pinch-zoom blocked on phones
 - Two different Sunday opening times
