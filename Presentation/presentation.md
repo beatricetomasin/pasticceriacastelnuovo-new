@@ -1,5 +1,5 @@
 ---
-title: "castelnuovo-new"
+title: "pasticceriacastelnuovo-new"
 subtitle: "A web redesign proposal for the Pasticceria Castelnuovo, Milan"
 author: "Beatrice Tomasin"
 ---
