@@ -15,7 +15,8 @@ format:
 
 A small, family-run Milan bakery with a website that needed refactoring.
 
-Weaknesses:
+**Weaknesses:**
+
 - Last edited in 2017
 - Pinch-zoom blocked on phones
 - Two different Sunday opening times
@@ -25,19 +26,19 @@ Weaknesses:
 
 ## The proposal
 
-**Goal:** a faster, more accessible, easy-to-maintain site that helps people order cakes and find the shop.
+**Goal:** a faster, more accessible, easy-to-maintain site.
 
 - Single-page prototype in Italian, designed mobile-first
-- Order and booking form, reviews, opening hours with an "open now" badge
+- Order and booking form, reviews, opening hours with an "open now" badge at the top
 - Warm identity: cream, cocoa and peach
 
 ## Technology
 
-- HTML5 and CSS3 (custom properties, Flexbox)
+- HTML5 and CSS3
 - Bootstrap 5.3 grid, navbar, cards, carousel; Bootstrap Icons
 - Vanilla JavaScript: cookie banner, A/B test, form validation, opening hours
 - Google Fonts: Playfair Display and Nunito Sans
-- GitHub Pages hosting, no CMS
+- GitHub Pages hosting
 
 ## Results
 
