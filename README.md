@@ -5,8 +5,8 @@ A redesign proposal (model website) for the **Pasticceria Castelnuovo**, a famil
 > **Disclaimer:** this is an unofficial student project. It is not the official website of the Pasticceria Castelnuovo and is not affiliated with the business.
 
 ## How to view it
-- **Live page:** `https://beatricetomasin.github.io/pasticceriacastelnuovo-new/`
-- **Presentation (Reveal.js):** `https://beatricetomasin.github.io/pasticceriacastelnuovo-new/Presentation/presentation.html`
+- **Live page:** [https://beatricetomasin.github.io/pasticceriacastelnuovo-new/](https://beatricetomasin.github.io/pasticceriacastelnuovo-new/)
+- **Presentation (Reveal.js):** [https://beatricetomasin.github.io/pasticceriacastelnuovo-new/presentation/presentation.html](https://beatricetomasin.github.io/pasticceriacastelnuovo-new/presentation/presentation.html)
 - **Locally:** clone the repository and open `index.html` in a browser.
 
 ## Why a redesign
