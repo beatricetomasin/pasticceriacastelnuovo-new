@@ -6,7 +6,7 @@ A redesign proposal (model website) for the **Pasticceria Castelnuovo**, a famil
 
 ## How to view it
 - **Live page:** [https://beatricetomasin.github.io/pasticceriacastelnuovo-new/](https://beatricetomasin.github.io/pasticceriacastelnuovo-new/)
-- **Presentation (Reveal.js):** [https://beatricetomasin.github.io/pasticceriacastelnuovo-new/presentation/presentation.html](https://beatricetomasin.github.io/pasticceriacastelnuovo-new/presentation/presentation.html)
+- **Presentation:** [https://beatricetomasin.github.io/pasticceriacastelnuovo-new/presentation/presentation.html](https://beatricetomasin.github.io/pasticceriacastelnuovo-new/presentation/presentation.html)
 - **Locally:** clone the repository and open `index.html` in a browser.
 
 ## Why a redesign
