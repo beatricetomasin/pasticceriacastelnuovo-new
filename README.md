@@ -58,5 +58,12 @@ README.md
 - Social links point to the business's public Instagram, Facebook and Tripadvisor pages
 - All content, trademarks and photographs remain the property of the Pasticceria Castelnuovo
 
+## AI use declaration
+I used two AI tools, Claude (Anthropic), and Google Gemini as a learning and review aid during this project.
+
+- **What for:** brainstorming the visual direction (colour palette, typography, layout), reviewing my HTML, CSS and JavaScript for errors and accessibility issues.
+- **Which parts of the project:** HTML structure, CSS, JavaScript.
+- **What I did myself:** I wrote and edited all the code and text of the site.
+
 ## Author
-Beatrice Tomasin, web communication exam project.
+Beatrice Tomasin – web communication exam project.
